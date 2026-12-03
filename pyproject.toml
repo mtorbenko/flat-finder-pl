@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flat-finder-pl"
+version = "0.1.0"
+description = "Local rental finder for Poland that shows the real monthly cost"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Makc240305" }]
+keywords = ["rental", "poland", "olx", "otodom", "playwright", "fastapi"]
+classifiers = [
+  "Programming Language :: Python :: 3.11",
+  "Operating System :: MacOS",
+  "Operating System :: Microsoft :: Windows",
+  "Private :: Do Not Upload",
+]
+requires-python = ">=3.11"
+dependencies = ["playwright>=1.50,<2", "certifi", "fastapi>=0.110", "uvicorn>=0.29"]
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx2", "ruff"]
+
+[project.scripts]
+flat-finder = "flat_finder.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Makc240305/flat-finder-pl"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+flat_finder = ["web/*", "web/assets/*", "cities/*.toml", "store/migrations/*.sql"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "C4", "RET", "PIE"]
+ignore = ["C408"]  # dict(...) reads better than literals for keyword-style records
+
+[tool.ruff.lint.per-file-ignores]
+"src/flat_finder/api/server.py" = ["B008"]  # FastAPI declares request bodies with Body(...)
+
+[tool.ruff.format]
+quote-style = "single"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
