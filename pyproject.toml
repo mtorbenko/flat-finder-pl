@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Local rental finder for Poland that shows the real monthly cost"
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Makc240305" }]
+authors = [{ name = "mtorbenko" }]
 keywords = ["rental", "poland", "olx", "otodom", "playwright", "fastapi"]
 classifiers = [
   "Programming Language :: Python :: 3.11",
@@ -26,7 +26,7 @@ dev = ["pytest", "httpx2", "ruff"]
 flat-finder = "flat_finder.cli:main"
 
 [project.urls]
-Repository = "https://github.com/Makc240305/flat-finder-pl"
+Repository = "https://github.com/mtorbenko/flat-finder-pl"
 
 [tool.setuptools.packages.find]
 where = ["src"]
