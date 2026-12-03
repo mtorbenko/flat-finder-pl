@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+${refresh}
+<title>Новий рік: будинки</title>
+<style>
+:root { --bg: #f8f7f4; --panel: #fff; --ink: #1c1b18; --muted: #6a665f; --line: #dcd9d2; --accent: #2c6a4d; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #141413; --panel: #1c1c1a; --ink: #edebe6; --muted: #a8a59e; --line: #33322f; --accent: #6cc396; }
+}
+* { box-sizing: border-box; }
+body { font: 15px/1.45 system-ui, sans-serif; margin: 0; padding: 24px; color: var(--ink); background: var(--bg); }
+h1 { font-size: 22px; line-height: 1.25; margin: 0 0 8px; text-wrap: balance; }
+p { margin: 0 0 12px; color: var(--muted); max-width: 70ch; }
+a { color: var(--accent); text-underline-offset: 3px; overflow-wrap: anywhere; }
+small { display: block; color: var(--muted); }
+.live { color: var(--accent); font-weight: 600; }
+label { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 16px; cursor: pointer; max-width: 70ch; }
+label input { margin-top: 3px; width: 18px; height: 18px; flex: none; accent-color: var(--accent); }
+body.only tr.other { display: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; position: sticky; top: 0; background: var(--bg); }
+td.fact { white-space: nowrap; font-variant-numeric: tabular-nums; }
+td.note { color: var(--muted); min-width: 22ch; }
+
+/* On a phone every listing becomes a card: the name, then the facts in two columns, then the note. */
+@media (max-width: 760px) {
+  body { padding: 16px; }
+  thead { display: none; }
+  table, tbody { display: block; }
+  tr {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; padding: 14px; margin: 0 0 12px;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+  }
+  td { display: block; padding: 0; border: 0; }
+  td.name, td.note { grid-column: 1 / -1; }
+  td.name a { font-weight: 600; font-size: 16px; }
+  td.fact { white-space: normal; }
+  td.fact::before { content: attr(data-label); display: block; font-size: 12px; color: var(--muted); }
+  td.note:empty { display: none; }
+}
+</style>
+</head>
+<body>
+<h1>Будинки на Новий рік, 31.12–02.01, ${people} людей</h1>
+${status}
+<p>Знайдено ${total}. Зверху ті, що вміщують групу й вільні на ці дати. «—» означає, що в оголошенні цього не написано:
+вільні дати й ціну за новорічні дні тоді треба питати у власника.</p>
+<label><input type="checkbox" id="only">
+Лише один дім на всю групу від ${people} людей (${houses} з ${total}). Без кімнат, апартаментів, окремих будиночків і цін за особу</label>
+<table>
+<thead><tr>
+  <th>Оголошення</th><th>Людей</th><th>Сауна</th><th>Вільно 31–2</th><th>Ціна на OLX</th>
+  <th>За ніч, увесь будинок</th><th>За Новий рік</th><th>Примітка</th>
+</tr></thead>
+<tbody>
+${rows}
+</tbody>
+</table>
+<script>
+// The filter and the scroll position survive the automatic refresh.
+const box = document.getElementById('only');
+box.checked = localStorage.getItem('nye.only') !== 'no';
+function apply() {
+  document.body.classList.toggle('only', box.checked);
+  localStorage.setItem('nye.only', box.checked ? 'yes' : 'no');
+}
+box.onchange = apply;
+apply();
+scrollTo(0, Number(sessionStorage.getItem('nye.y')) || 0);
+addEventListener('beforeunload', () => sessionStorage.setItem('nye.y', scrollY));
+</script>
+</body>
+</html>
