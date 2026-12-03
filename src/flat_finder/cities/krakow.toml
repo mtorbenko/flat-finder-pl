@@ -1,0 +1,59 @@
+name = "Kraków"
+
+[sources]
+olx = { slug = "krakow" }
+otodom = { path = "malopolskie/krakow/krakow/krakow" }
+
+[[districts]]
+name = "Bieńczyce"
+
+[[districts]]
+name = "Bieżanów-Prokocim"
+
+[[districts]]
+name = "Bronowice"
+
+[[districts]]
+name = "Czyżyny"
+
+[[districts]]
+name = "Dębniki"
+
+[[districts]]
+name = "Grzegórzki"
+
+[[districts]]
+name = "Krowodrza"
+
+[[districts]]
+name = "Łagiewniki-Borek Fałęcki"
+
+[[districts]]
+name = "Mistrzejowice"
+
+[[districts]]
+name = "Nowa Huta"
+
+[[districts]]
+name = "Podgórze"
+
+[[districts]]
+name = "Podgórze Duchackie"
+
+[[districts]]
+name = "Prądnik Biały"
+
+[[districts]]
+name = "Prądnik Czerwony"
+
+[[districts]]
+name = "Stare Miasto"
+
+[[districts]]
+name = "Swoszowice"
+
+[[districts]]
+name = "Wzgórza Krzesławickie"
+
+[[districts]]
+name = "Zwierzyniec"

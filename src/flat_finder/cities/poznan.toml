@@ -1,0 +1,20 @@
+name = "Poznań"
+
+[sources]
+olx = { slug = "poznan" }
+otodom = { path = "wielkopolskie/poznan/poznan/poznan" }
+
+[[districts]]
+name = "Grunwald"
+
+[[districts]]
+name = "Jeżyce"
+
+[[districts]]
+name = "Nowe Miasto"
+
+[[districts]]
+name = "Stare Miasto"
+
+[[districts]]
+name = "Wilda"

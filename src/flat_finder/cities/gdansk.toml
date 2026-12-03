@@ -1,0 +1,226 @@
+# Site ids were read from the sites' own district lists (November 2026).
+# A value may be a list when a site splits the district; "shared" names the district a site merges it with.
+name = "Gdańsk"
+
+[sources]
+olx = { slug = "gdansk" }
+otodom = { path = "pomorskie/gdansk/gdansk/gdansk" }
+trojmiasto = { slug = "gdansk" }
+
+[[districts]]
+name = "Aniołki"
+olx = "97"
+otodom = "aniolki"
+trojmiasto = "aniolki"
+
+[[districts]]
+name = "Brętowo"
+olx = "427"
+otodom = "bretowo"
+
+[[districts]]
+name = "Brzeźno"
+olx = "113"
+otodom = "brzezno"
+trojmiasto = "brzezno"
+
+[[districts]]
+name = "Chełm"
+aliases = ["chelm", "chelmie"]
+olx = "93"
+otodom = "chelm"
+trojmiasto = "chelm"
+shared = { olx = "Gdańsk Południe" }
+
+[[districts]]
+name = "Jasień"
+aliases = ["jasien", "jasieniu"]
+olx = "691"
+otodom = "jasien"
+trojmiasto = "jasien"
+
+[[districts]]
+name = "Kokoszki"
+olx = "423"
+otodom = "kokoszki"
+trojmiasto = "kokoszki"
+
+[[districts]]
+name = "Krakowiec-Górki Zachodnie"
+otodom = "krakowiec--gorki-zachodnie"
+trojmiasto = "gorki-zachodnie"
+
+[[districts]]
+name = "Letnica"
+olx = "123"
+otodom = "letnica"
+trojmiasto = "letnica"
+
+[[districts]]
+name = "Matarnia"
+olx = "105"
+otodom = "matarnia"
+trojmiasto = "rebiechowo-matarnia"
+
+[[districts]]
+name = "Młyniska"
+olx = "137"
+otodom = "mlyniska"
+trojmiasto = "mlyniska"
+
+[[districts]]
+name = "Nowy Port"
+olx = "125"
+otodom = "nowy-port"
+trojmiasto = "nowy-port"
+
+[[districts]]
+name = "Oliwa"
+olx = "109"
+otodom = "oliwa"
+trojmiasto = "oliwa"
+
+[[districts]]
+name = "Olszynka"
+olx = "133"
+trojmiasto = "olszynka"
+
+[[districts]]
+name = "Orunia Górna-Gdańsk Południe"
+olx = "93"
+otodom = "orunia-gorna--gdansk-poludnie"
+trojmiasto = "orunia-gorna"
+shared = { olx = "Chełm" }
+
+[[districts]]
+name = "Orunia-Św. Wojciech-Lipce"
+olx = "91"
+trojmiasto = ["orunia-dolna", "sw-wojciech"]
+
+[[districts]]
+name = "Osowa"
+olx = "429"
+otodom = "osowa"
+trojmiasto = "osowa"
+
+[[districts]]
+name = "Piecki-Migowo"
+aliases = ["piecki", "migowo", "migowie", "morena", "morenie"]
+olx = "103"
+otodom = "piecki--migowo"
+trojmiasto = "morena"
+
+[[districts]]
+name = "Przeróbka"
+olx = "127"
+trojmiasto = "przerobka"
+shared = { olx = "Stogi" }
+
+[[districts]]
+name = "Przymorze Małe"
+olx = "115"
+otodom = "przymorze-male"
+trojmiasto = "przymorze"
+
+[[districts]]
+name = "Przymorze Wielkie"
+olx = "119"
+otodom = "przymorze-wielkie"
+trojmiasto = "przymorze-wielkie"
+
+[[districts]]
+name = "Rudniki"
+otodom = "rudniki"
+trojmiasto = "rudniki"
+
+[[districts]]
+name = "Siedlce"
+aliases = ["siedlce", "siedlcach"]
+olx = "95"
+otodom = "siedlce"
+trojmiasto = "siedlce"
+
+[[districts]]
+name = "Stogi"
+olx = "127"
+otodom = "stogi"
+trojmiasto = "stogi"
+shared = { olx = "Przeróbka" }
+
+[[districts]]
+name = "Strzyża"
+olx = "101"
+otodom = "strzyza"
+trojmiasto = "strzyza"
+
+[[districts]]
+name = "Suchanino"
+aliases = ["suchanino", "suchaninie"]
+olx = "425"
+otodom = "suchanino"
+trojmiasto = "suchanino"
+
+[[districts]]
+name = "Śródmieście"
+olx = "135"
+otodom = "srodmiescie"
+trojmiasto = ["srodmiescie", "mlode-miasto"]
+
+[[districts]]
+name = "Ujeścisko-Łostowice"
+olx = "770"
+otodom = "ujescisko--lostowice"
+trojmiasto = ["ujescisko", "lostowice"]
+
+[[districts]]
+name = "VII Dwór"
+olx = "107"
+otodom = "vii-dwor"
+trojmiasto = "vii-dwor"
+
+[[districts]]
+name = "Wrzeszcz Dolny"
+olx = "99"
+otodom = "wrzeszcz-dolny"
+trojmiasto = "wrzeszcz-dolny"
+shared = { olx = "Wrzeszcz Górny" }
+
+[[districts]]
+name = "Wrzeszcz Górny"
+olx = "99"
+otodom = "wrzeszcz-gorny"
+trojmiasto = "wrzeszcz"
+shared = { olx = "Wrzeszcz Dolny" }
+
+[[districts]]
+name = "Wyspa Sobieszewska"
+aliases = ["sobieszew"]
+olx = "499"
+otodom = "wyspa-sobieszewska"
+trojmiasto = "sobieszewo"
+
+[[districts]]
+name = "Wzgórze Mickiewicza"
+olx = "421"
+otodom = "wzgorze-mickiewicza"
+trojmiasto = "wzgorze-mickiewicza"
+
+[[districts]]
+name = "Zaspa-Młyniec"
+olx = "121"
+otodom = "zaspa--mlyniec"
+trojmiasto = "zaspa"
+shared = { trojmiasto = "Zaspa-Rozstaje" }
+
+[[districts]]
+name = "Zaspa-Rozstaje"
+olx = "117"
+otodom = "zaspa--rozstaje"
+trojmiasto = "zaspa"
+shared = { trojmiasto = "Zaspa-Młyniec" }
+
+[[districts]]
+name = "Żabianka-Wejhera-Jelitkowo-Tysiąclecia"
+olx = "111"
+otodom = ["zabianka", "wejhera", "jelitkowo", "tysiaclecia"]
+trojmiasto = ["zabianka", "jelitkowo"]

@@ -1,0 +1,6 @@
+name = "Sopot"
+
+[sources]
+olx = { slug = "sopot" }
+otodom = { path = "pomorskie/sopot/sopot/sopot" }
+trojmiasto = { slug = "sopot" }

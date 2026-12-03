@@ -1,0 +1,17 @@
+name = "Łódź"
+
+[sources]
+olx = { slug = "lodz" }
+otodom = { path = "lodzkie/lodz/lodz/lodz" }
+
+[[districts]]
+name = "Bałuty"
+
+[[districts]]
+name = "Polesie"
+
+[[districts]]
+name = "Śródmieście"
+
+[[districts]]
+name = "Widzew"

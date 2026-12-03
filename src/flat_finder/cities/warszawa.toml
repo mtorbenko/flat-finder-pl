@@ -1,0 +1,59 @@
+name = "Warszawa"
+
+[sources]
+olx = { slug = "warszawa" }
+otodom = { path = "mazowieckie/warszawa/warszawa/warszawa" }
+
+[[districts]]
+name = "Bemowo"
+
+[[districts]]
+name = "Białołęka"
+
+[[districts]]
+name = "Bielany"
+
+[[districts]]
+name = "Mokotów"
+
+[[districts]]
+name = "Ochota"
+
+[[districts]]
+name = "Praga-Południe"
+
+[[districts]]
+name = "Praga-Północ"
+
+[[districts]]
+name = "Rembertów"
+
+[[districts]]
+name = "Śródmieście"
+
+[[districts]]
+name = "Targówek"
+
+[[districts]]
+name = "Ursus"
+
+[[districts]]
+name = "Ursynów"
+
+[[districts]]
+name = "Wawer"
+
+[[districts]]
+name = "Wesoła"
+
+[[districts]]
+name = "Wilanów"
+
+[[districts]]
+name = "Włochy"
+
+[[districts]]
+name = "Wola"
+
+[[districts]]
+name = "Żoliborz"

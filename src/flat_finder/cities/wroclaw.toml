@@ -1,0 +1,20 @@
+name = "Wrocław"
+
+[sources]
+olx = { slug = "wroclaw" }
+otodom = { path = "dolnoslaskie/wroclaw/wroclaw/wroclaw" }
+
+[[districts]]
+name = "Fabryczna"
+
+[[districts]]
+name = "Krzyki"
+
+[[districts]]
+name = "Psie Pole"
+
+[[districts]]
+name = "Stare Miasto"
+
+[[districts]]
+name = "Śródmieście"

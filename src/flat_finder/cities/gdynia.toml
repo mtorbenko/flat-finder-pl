@@ -1,0 +1,69 @@
+name = "Gdynia"
+
+[sources]
+olx = { slug = "gdynia" }
+otodom = { path = "pomorskie/gdynia/gdynia/gdynia" }
+trojmiasto = { slug = "gdynia" }
+
+[[districts]]
+name = "Babie Doły"
+
+[[districts]]
+name = "Chwarzno-Wiczlino"
+
+[[districts]]
+name = "Chylonia"
+
+[[districts]]
+name = "Cisowa"
+
+[[districts]]
+name = "Dąbrowa"
+
+[[districts]]
+name = "Działki Leśne"
+
+[[districts]]
+name = "Grabówek"
+
+[[districts]]
+name = "Kamienna Góra"
+
+[[districts]]
+name = "Karwiny"
+
+[[districts]]
+name = "Leszczynki"
+
+[[districts]]
+name = "Mały Kack"
+
+[[districts]]
+name = "Obłuże"
+
+[[districts]]
+name = "Oksywie"
+
+[[districts]]
+name = "Orłowo"
+
+[[districts]]
+name = "Pogórze"
+
+[[districts]]
+name = "Pustki Cisowskie-Demptowo"
+
+[[districts]]
+name = "Redłowo"
+
+[[districts]]
+name = "Śródmieście"
+
+[[districts]]
+name = "Wielki Kack"
+
+[[districts]]
+name = "Witomino"
+
+[[districts]]
+name = "Wzgórze Św. Maksymiliana"
