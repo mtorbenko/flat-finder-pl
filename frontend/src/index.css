@@ -1,0 +1,152 @@
+@import 'tailwindcss';
+
+/* ---------- colours and fonts: the only place to change the look ---------- */
+/* Light ramp: graphite, a touch warm. Accent: moss (the project's existing green). */
+
+:root {
+  --bg: #f8f7f4;
+  --panel: #fff;
+  --raised: #f1f0ec;
+  --sunk: #f4f3ef;
+  --line: rgba(28, 27, 24, 0.09);
+  --line-2: rgba(28, 27, 24, 0.16);
+  --t1: #1c1b18;
+  --t2: #55524b;
+  --t3: #75716a;
+  --accent: #2c6a4d;
+  --accent-soft: rgba(44, 106, 77, 0.1);
+  --ok: #2c6a4d;
+  --warn: #9a6a12;
+  --bad: #c2372f;
+  --seg1: #2c6a4d;
+  --seg2: #8db7a0;
+  --seg3: #c9a356;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --sans: 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #141413;
+    --panel: #1a1a18;
+    --raised: #242422;
+    --sunk: #111110;
+    --line: rgba(237, 235, 230, 0.08);
+    --line-2: rgba(237, 235, 230, 0.14);
+    --t1: #edebe6;
+    --t2: #a8a59e;
+    --t3: #8a877f;
+    --accent: #6cc396;
+    --accent-soft: rgba(108, 195, 150, 0.12);
+    --ok: #6cc396;
+    --warn: #e0b25a;
+    --bad: #ee6a62;
+    --seg1: #6cc396;
+    --seg2: #3f7a5b;
+    --seg3: #c9a356;
+  }
+}
+
+:root[data-theme='dark'] {
+  --bg: #141413;
+  --panel: #1a1a18;
+  --raised: #242422;
+  --sunk: #111110;
+  --line: rgba(237, 235, 230, 0.08);
+  --line-2: rgba(237, 235, 230, 0.14);
+  --t1: #edebe6;
+  --t2: #a8a59e;
+  --t3: #8a877f;
+  --accent: #6cc396;
+  --accent-soft: rgba(108, 195, 150, 0.12);
+  --ok: #6cc396;
+  --warn: #e0b25a;
+  --bad: #ee6a62;
+  --seg1: #6cc396;
+  --seg2: #3f7a5b;
+  --seg3: #c9a356;
+}
+
+/* Tailwind names for the tokens above: bg-panel, text-ink-2, border-line and so on.
+   Dark mode needs no extra classes, because the variables themselves change. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-raised: var(--raised);
+  --color-sunk: var(--sunk);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-2);
+  --color-ink: var(--t1);
+  --color-ink-2: var(--t2);
+  --color-ink-3: var(--t3);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-rent: var(--seg1);
+  --color-fee: var(--seg2);
+  --color-extra: var(--seg3);
+  --font-sans: var(--sans);
+  --font-mono: var(--mono);
+  --ease-soft: var(--ease);
+  --breakpoint-md: 901px; /* below: one column, the detail slides over the list */
+  --breakpoint-lg: 1181px;
+  --animate-live: live 1.8s var(--ease) infinite;
+
+  @keyframes live {
+    50% {
+      opacity: 0.35;
+    }
+  }
+}
+
+/* ---------- what the browser draws by itself ---------- */
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    background: var(--bg);
+    color: var(--t1);
+    font: 14px/20px var(--sans);
+    -webkit-font-smoothing: antialiased;
+    caret-color: var(--accent);
+    accent-color: var(--accent);
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--line-2) transparent;
+  }
+  ::selection {
+    background: var(--accent-soft);
+    color: var(--t1);
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  a {
+    color: var(--accent);
+    text-underline-offset: 3px;
+  }
+  mark {
+    background: rgba(201, 163, 86, 0.32);
+    color: inherit;
+    border-radius: 3px;
+    padding: 0 1px;
+  }
+  q {
+    quotes: '«' '»';
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
